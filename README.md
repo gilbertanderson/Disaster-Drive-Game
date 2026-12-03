@@ -1,4 +1,11 @@
-# My Game: Disaster
+# Disaster Drive
+
+**Play it:** [Disaster Drive on Unity Play](https://play.unity.com/en/games/27810141-6ec4-4380-9ae4-667e9f9207da/disaster-drive), in your browser with no download. More of my work is at [gilbertanderson.com](https://gilbertanderson.com/).
+
+![Two-player chase view: a blue car and an armored truck on the starting line, three seconds to go](docs/cover.jpg)
+
+![Top-down view mid-run: dodging rocks on a dirt road, wave 2](docs/top-down.jpg)
+
 
 ## Overview
 `My Game: Disaster` is a Unity 3D arcade-style endless driving game built with **Unity 6000.4.7f1**.
